@@ -1,0 +1,62 @@
+# libjl1 CI -- DX Jungle (https://dxjungle.nl)
+# SPDX-License-Identifier: GPL-3.0-or-later
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Linux x86_64
+            os: ubuntu-24.04
+          - name: Windows x64
+            os: windows-2022
+          - name: Linux ARM64 (Raspberry Pi class)
+            os: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build --config Release -j 4
+
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
+
+      - name: Smoke test (encode + decode roundtrip)
+        shell: bash
+        run: |
+          BIN=build
+          if [ -d build/Release ]; then BIN=build/Release; fi
+          "$BIN/jl1-encode" --from PD1ABC --to PD1XYZ --mode robust \
+            --text "Hello Jungle" --output test.wav
+          "$BIN/jl1-decode" test.wav | grep -q "Hello Jungle"
+          "$BIN/jl1-integration-example"
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: libjl1-${{ matrix.os }}
+          path: |
+            build/libjl1.*
+            build/jl1.*
+            build/Release/libjl1.*
+            build/Release/jl1.*
+            build/jl1-encode*
+            build/jl1-decode*
+            build/jl1-monitor*
+            build/Release/jl1-encode*
+            build/Release/jl1-decode*
+            build/Release/jl1-monitor*
+          if-no-files-found: ignore
