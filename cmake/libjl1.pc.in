@@ -1,0 +1,11 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+exec_prefix=${prefix}
+libdir=${prefix}/@CMAKE_INSTALL_LIBDIR@
+includedir=${prefix}/@CMAKE_INSTALL_INCLUDEDIR@
+
+Name: libjl1
+Description: Official standalone modem library for JungleLink JL1 (DX Jungle)
+Version: @PROJECT_VERSION@
+Libs: -L${libdir} -ljl1
+Libs.private: -lm
+Cflags: -I${includedir}
