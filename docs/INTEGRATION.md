@@ -260,6 +260,10 @@ and the summary in [PROTOCOL-OVERVIEW.md](PROTOCOL-OVERVIEW.md).
 
 ## Attribution in your host application
 
+JungleLink (JL1)
+Created and originally developed in 2026 by PD1TWO (Dev-Monkey), founder of DX Jungle, the Netherlands.
+https://dxjungle.nl
+
 libjl1 is GPL-3.0-or-later with an additional attribution term under
 GPLv3 section 7(b) (full wording in the distribution `NOTICE` file).
 For the original DX Jungle material, preserve the official
