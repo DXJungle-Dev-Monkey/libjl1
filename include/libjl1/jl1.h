@@ -4,6 +4,10 @@
  * One protocol. Any radio. Any platform.
  * Open-source digital radio messaging by DX Jungle (https://dxjungle.nl).
  *
+ * JungleLink (JL1) -- created and originally developed in 2026 by
+ * PD1TWO (Dev-Monkey), founder of DX Jungle, the Netherlands.
+ * https://dxjungle.nl -- see AUTHORS.md and NOTICE.
+ *
  * This header is the stable C interface. The library is a faithful C11
  * port of the proven JungleLink Studio (JavaScript) and JL1 Chat
  * (Java) implementations; the wire protocol and waveform are unchanged.
