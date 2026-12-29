@@ -1,0 +1,4 @@
+rss_before_kb=2868
+rss_200_contexts_kb=16444
+bytes_per_context_approx=69509
+sizeof_jl1_message=8920

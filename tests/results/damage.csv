@@ -1,0 +1,13 @@
+case,decoded
+truncated_90pct,0
+truncated_75pct,0
+truncated_50pct,0
+truncated_25pct,0
+zero_burst_10ms,1
+zero_burst_20ms,1
+zero_burst_40ms,1
+zero_burst_80ms,1
+zero_burst_160ms,0
+clip_50pct_peak,1
+clip_30pct_peak,1
+clip_10pct_peak,1

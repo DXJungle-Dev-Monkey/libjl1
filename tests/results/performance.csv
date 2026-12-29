@@ -1,0 +1,4 @@
+speed,frame_samples,airtime_s,encode_ms,decode_ms,net_bit_rate_bps
+robust,16080,1.340,0.215,1.187,656.2
+normal,9360,0.780,0.135,1.091,1312.5
+fast,5840,0.487,0.079,0.961,2625.0
