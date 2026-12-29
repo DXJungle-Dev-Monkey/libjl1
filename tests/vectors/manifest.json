@@ -1,0 +1,152 @@
+{
+  "generator": "JungleLink Studio JavaScript modem (junglelink-modem.mjs + junglelink-protocol.mjs) under Node",
+  "sampleRate": 12000,
+  "format": "WAV PCM16 mono",
+  "vectors": [
+    {
+      "file": "js-robust-directed.wav",
+      "speed": "robust",
+      "samples": 10640,
+      "frameBytes": 56,
+      "expect": {
+        "type": "CHAT",
+        "from": "PD1ABC",
+        "to": "PD1XYZ",
+        "grid": "JO22NC",
+        "text": "Hello Jungle"
+      }
+    },
+    {
+      "file": "js-normal-broadcast.wav",
+      "speed": "normal",
+      "samples": 6480,
+      "frameBytes": 54,
+      "expect": {
+        "type": "CHAT",
+        "from": "PD1ABC",
+        "to": "*",
+        "grid": "JO22NC",
+        "text": "CQ all stations"
+      }
+    },
+    {
+      "file": "js-fast-directed.wav",
+      "speed": "fast",
+      "samples": 4560,
+      "frameBytes": 54,
+      "expect": {
+        "type": "CHAT",
+        "from": "PD1ABC",
+        "to": "PD1XYZ",
+        "grid": "JO22NC",
+        "text": "Fast hello"
+      }
+    },
+    {
+      "file": "js-normal-beacon.wav",
+      "speed": "normal",
+      "samples": 6160,
+      "frameBytes": 51,
+      "expect": {
+        "type": "HELLO",
+        "from": "PD1ABC",
+        "to": "*",
+        "grid": "JO22NC",
+        "text": "JungleLink beacon"
+      }
+    },
+    {
+      "file": "js-normal-ack.wav",
+      "speed": "normal",
+      "samples": 5200,
+      "frameBytes": 38,
+      "expect": {
+        "type": "ACK",
+        "from": "PD1XYZ",
+        "to": "PD1ABC",
+        "grid": "",
+        "text": ""
+      }
+    },
+    {
+      "file": "js-normal-ping.wav",
+      "speed": "normal",
+      "samples": 4880,
+      "frameBytes": 30,
+      "expect": {
+        "type": "PING",
+        "from": "PD1ABC",
+        "to": "PD1XYZ",
+        "grid": "",
+        "text": ""
+      }
+    }
+  ],
+  "cVectors": [
+    {
+      "file": "c-robust-directed.wav",
+      "speed": "robust",
+      "generator": "libjl1 jl1-encode",
+      "expect": {
+        "type": "CHAT",
+        "from": "PD1ABC",
+        "to": "PD1XYZ",
+        "grid": "JO22NC",
+        "text": "Hello Jungle"
+      },
+      "verifiedWith": "Studio JS jlDemodulate+decodeFrame"
+    },
+    {
+      "file": "c-normal-broadcast.wav",
+      "speed": "normal",
+      "generator": "libjl1 jl1-encode",
+      "expect": {
+        "type": "CHAT",
+        "from": "PD1ABC",
+        "to": "*",
+        "grid": "JO22NC",
+        "text": "CQ all stations"
+      },
+      "verifiedWith": "Studio JS jlDemodulate+decodeFrame"
+    },
+    {
+      "file": "c-fast-directed.wav",
+      "speed": "fast",
+      "generator": "libjl1 jl1-encode",
+      "expect": {
+        "type": "CHAT",
+        "from": "PD1ABC",
+        "to": "PD1XYZ",
+        "grid": "JO22NC",
+        "text": "Fast hello"
+      },
+      "verifiedWith": "Studio JS jlDemodulate+decodeFrame"
+    },
+    {
+      "file": "c-normal-beacon.wav",
+      "speed": "normal",
+      "generator": "libjl1 jl1-encode",
+      "expect": {
+        "type": "HELLO",
+        "from": "PD1ABC",
+        "to": "*",
+        "grid": "JO22NC",
+        "text": "JungleLink beacon"
+      },
+      "verifiedWith": "Studio JS jlDemodulate+decodeFrame"
+    },
+    {
+      "file": "c-normal-ping.wav",
+      "speed": "normal",
+      "generator": "libjl1 jl1-encode",
+      "expect": {
+        "type": "PING",
+        "from": "PD1ABC",
+        "to": "PD1XYZ",
+        "grid": "",
+        "text": ""
+      },
+      "verifiedWith": "Studio JS jlDemodulate+decodeFrame"
+    }
+  ]
+}
