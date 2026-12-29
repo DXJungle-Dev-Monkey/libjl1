@@ -6,8 +6,14 @@
  * SNR definition: 10*log10(mean square of the modulated packet,
  * silence guards included / noise variance), AWGN added to the whole
  * buffer. This is a simulation, not an on-air measurement. */
+#if !defined(_WIN32)
 #define _POSIX_C_SOURCE 199309L
+#endif
 #include "libjl1/jl1.h"
+#ifdef _WIN32
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#endif
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -139,9 +145,16 @@ static float *freq_shift(const float *pcm, size_t count, double hz)
 
 static double now_seconds(void)
 {
+#ifdef _WIN32
+    LARGE_INTEGER freq, count;
+    QueryPerformanceFrequency(&freq);
+    QueryPerformanceCounter(&count);
+    return (double)count.QuadPart / (double)freq.QuadPart;
+#else
     struct timespec ts;
     clock_gettime(CLOCK_MONOTONIC, &ts);
     return ts.tv_sec + ts.tv_nsec / 1e9;
+#endif
 }
 
 int main(int argc, char **argv)
