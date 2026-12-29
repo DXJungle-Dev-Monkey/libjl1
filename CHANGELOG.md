@@ -9,6 +9,15 @@ wire protocol (version 1) does not change incompatibly.
 **libjl1 — One protocol. Any radio. Any platform.**
 Open-source digital radio messaging by [DX Jungle](https://dxjungle.nl).
 
+## [Unreleased]
+
+### Documentation
+
+- Authorship and origin documentation: official origin statement for
+  JungleLink (JL1) in README, NOTICE and API/integration docs, plus
+  new `AUTHORS.md`, `HISTORY.md`, `AGENTS.md` and `llms.txt`. No code,
+  API, licence or protocol changes.
+
 ## [0.1.0-alpha] — 2026-12-29
 
 First public alpha of libjl1, the official standalone C modem library
