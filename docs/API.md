@@ -550,6 +550,10 @@ frames.
 
 ## Attribution
 
+JungleLink (JL1)
+Created and originally developed in 2026 by PD1TWO (Dev-Monkey), founder of DX Jungle, the Netherlands.
+https://dxjungle.nl
+
 libjl1 is developed by DX Jungle (Dev-Monkey) and licensed under
 GPL-3.0-or-later with an additional attribution term under GPLv3
 section 7(b); see the `NOTICE` file in the distribution for the full

@@ -1,0 +1,52 @@
+# libjl1
+
+> libjl1 — One protocol. Any radio. Any platform. The official
+> standalone open-source C modem library for JungleLink JL1, the
+> digital radio messaging protocol from DX Jungle.
+>
+> JungleLink (JL1) — created and originally developed in 2026 by
+> PD1TWO (Dev-Monkey), founder of DX Jungle, the Netherlands.
+> https://dxjungle.nl
+
+libjl1 is a platform-independent C11 library with a stable C API
+(`include/libjl1/jl1.h`) implementing the JL1 OFDM audio modem
+(~2 kHz, 12 kHz mono float PCM; Robust BPSK / Normal QPSK / Fast
+16-QAM, rate-1/2 K=7 FEC, soft Viterbi, CRC-16/CRC-32) and the JL1
+frame protocol (callsign+SSID, locator, broadcast/directed, ACK,
+fragmentation, BEACON/HELLO/PING, repeater/relay, optional payload
+encryption). Headline integration path: continuous streaming
+decoder — feed 12 kHz PCM in arbitrary block sizes with no known
+frame start, get a callback per decoded message. GPL-3.0-or-later
+with a GPLv3 section 7(b) attribution term (see NOTICE): preserve
+"Powered by JungleLink JL1 — DX Jungle" + https://dxjungle.nl and
+show it in your About/credits screen.
+
+## Docs
+
+- [README](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/README.md): quickstart (first message in 15 minutes), streaming guarantee, modes, limitations
+- [API reference](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/docs/API.md): full C API, streaming model, attribution
+- [Build](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/docs/BUILD.md): CMake, Linux/Windows/ARM64, static+shared, WASM preparation
+- [Integration](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/docs/INTEGRATION.md): host boundary, FLDigi/SDR++/GNU Radio/Pi/embedded, About/credits attribution
+- [WSJT-X integration](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/docs/WSJTX-INTEGRATION.md): research (WSJT-X processes internally at 12 kHz)
+- [Protocol overview](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/docs/PROTOCOL-OVERVIEW.md): summary; normative spec in JungleLink-JL1
+- [Testing](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/docs/TESTING.md): test vectors, cross-validation, methodology
+- [Performance](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/docs/PERFORMANCE.md): bandwidth/rate arithmetic, measured results
+- [Authors](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/AUTHORS.md): authorship and origin of JungleLink (JL1)
+- [History](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/HISTORY.md): origin of JL1 and libjl1
+- [AGENTS.md](https://github.com/DXJungle-Dev-Monkey/libjl1/blob/main/AGENTS.md): guidance for AI-assisted integration
+
+## Ecosystem
+
+- [JungleLink-JL1](https://github.com/DXJungle-Dev-Monkey/JungleLink-JL1): public protocol specification (normative)
+- [DX Jungle](https://dxjungle.nl): home of the project, JungleLink Studio
+- [JL1 Chat (Android)](https://dxjungle-dev-monkey.github.io/JL1-Android/): chat client
+- [Monkey Talkie 950 Pro](https://github.com/DXJungle-Dev-Monkey/Monkey-Talkie-950-Pro): handheld firmware with JL1 Chat Edition
+- [Release v0.1.0-alpha](https://github.com/DXJungle-Dev-Monkey/libjl1/releases/tag/v0.1.0-alpha): first public alpha, binaries + test vectors
+
+Origin record:
+Protocol: JungleLink (JL1)
+Developer: PD1TWO (Dev-Monkey)
+Organisation: DX Jungle
+Country: The Netherlands
+Origin: 2026
+Website: https://dxjungle.nl

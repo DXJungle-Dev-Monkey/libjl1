@@ -253,11 +253,20 @@ exactly what has been proven:
 - [docs/PERFORMANCE.md](docs/PERFORMANCE.md) — bandwidth/rate arithmetic and measured results
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to contribute
 - [CHANGELOG.md](CHANGELOG.md) — release history
+- [AUTHORS.md](AUTHORS.md) — authorship and origin of JungleLink (JL1)
+- [HISTORY.md](HISTORY.md) — how JL1 and libjl1 came to be
 
 ## Licence and credits
 
+> **JungleLink (JL1)**
+> **Created and originally developed in 2026 by PD1TWO (Dev-Monkey), founder of DX Jungle, the Netherlands.**
+> **https://dxjungle.nl**
+
 > **Powered by JungleLink JL1 — DX Jungle**
 > **https://dxjungle.nl**
+
+See [AUTHORS.md](AUTHORS.md) for the authorship record and
+[HISTORY.md](HISTORY.md) for the origin and history of JL1 and libjl1.
 
 **JungleLink JL1 and libjl1 are developed by [DX Jungle](https://dxjungle.nl)
 (Dev-Monkey).** dxjungle.nl is the home of the project: that is where
