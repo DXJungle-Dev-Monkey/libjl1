@@ -1,0 +1,84 @@
+libjl1 — the official standalone modem library for JungleLink JL1
+One protocol. Any radio. Any platform.
+Copyright 2026 DX Jungle & Dev-Monkey
+
+libjl1 is developed by DX Jungle (Dev-Monkey).
+Home: DX Jungle — https://dxjungle.nl
+Protocol: https://github.com/DXJungle-Dev-Monkey/JungleLink-JL1
+Try JungleLink Studio: https://dxjungle.nl
+Dev-Monkey — https://github.com/DXJungle-Dev-Monkey
+
+Official attribution:
+  Powered by JungleLink JL1 — DX Jungle
+  https://dxjungle.nl
+
+Credits for JungleLink JL1 and libjl1 belong to DX Jungle: credit
+"DX Jungle (dxjungle.nl)" prominently, with a clear backlink to
+https://dxjungle.nl, wherever this library, its documentation or a
+derived work is presented.
+
+Licence
+libjl1 is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your
+option) any later version (GPL-3.0-or-later). See the LICENSE file in
+this distribution for the full licence text.
+
+Additional term under GNU GPL version 3, section 7(b)
+For the original material in this distribution, preserve the
+attribution above — the official attribution line "Powered by
+JungleLink JL1 — DX Jungle" together with the backlink to
+https://dxjungle.nl — in the README and documentation of derived
+works, and in the Appropriate Legal Notices displayed by works
+containing it. Where a derived work displays Appropriate Legal
+Notices (for example an About or credits screen), the attribution
+must be preserved there; developers are expressly asked to show the
+official attribution line visibly in their About or credits screen.
+This term does not apply to independent implementations of the JL1
+protocol or to third-party material.
+
+Branding
+The DX Jungle name, the DX JUNGLE wordmark, the logo and the ape
+artwork are the branding of the DX Jungle project. The GPL licence for
+the code does not grant the right to present a derived work as
+DX Jungle, or to use the name, logo or ape artwork as your own
+branding. Derived works must use their own name and branding while
+keeping the attribution and backlink above.
+
+Documentation credit
+JungleLink JL1 and libjl1 by DX Jungle (https://dxjungle.nl) and
+Dev-Monkey (https://github.com/DXJungle-Dev-Monkey). Original
+documentation and the banner artwork in assets/ are licensed under
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ unless stated
+otherwise in the document itself. When sharing it, credit DX Jungle
+(dxjungle.nl) and Dev-Monkey, link to the licence and indicate
+changes.
+
+Third-party material
+libjl1 includes no third-party code and has no required third-party
+dependencies. The section 7(b) term above applies only to the original
+DX Jungle material, not to any third-party material a derived work
+may add, and not to independent implementations of the JL1 protocol.
+
+Provenance of the code in this repository:
+- The modem (src/modem.c) is a C11 port of the JungleLink Studio
+  JavaScript modem (junglelink-modem.mjs, DX Jungle, GPL-3.0-or-later)
+  and its bit-compatible Java port Jl1Modem.java (JL1 Chat,
+  GPL-3.0-or-later).
+- The protocol layer (src/protocol.c) is a C11 port of
+  junglelink-protocol.mjs and Jl1Protocol.java / Jl1Ext.java
+  (DX Jungle, GPL-3.0-or-later), implementing the specification in the
+  JungleLink-JL1 repository (PROTOCOL.md).
+- Payload encryption (src/crypto.c) implements the JL1 encryption
+  specification from Jl1Crypto.java (DX Jungle, GPL-3.0-or-later):
+  ChaCha20-Poly1305 (RFC 8439) with PBKDF2-HMAC-SHA256 key derivation.
+  The SHA-256 (FIPS 180-4), ChaCha20 and Poly1305 primitives are
+  straightforward implementations of those public specifications,
+  written for libjl1. No third-party cryptographic code is included.
+- No website, Studio user-interface, server or other private DX Jungle
+  code is included in this repository; only the modem/protocol
+  algorithms needed for interoperability.
+
+JungleLink, JL1 and DX Jungle are names of the DX Jungle project.
+Amateur-radio callsigns in examples and tests (PD1ABC, PD1XYZ, ...)
+are fictitious.
