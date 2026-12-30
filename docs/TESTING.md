@@ -197,11 +197,21 @@ Hardware results are reported separately from simulation, with:
 - software versions on both ends (libjl1 and counterpart),
 - conditions and outcome, including failures.
 
-**v0.1.0-alpha: no hardware or on-air test of libjl1 itself has been
-performed yet.** The existing implementations' hardware history
-(Studio, JL1 Chat, Monkey Talkie firmware on real radios) is theirs
-and is not relabelled as libjl1's. The first libjl1 hardware log
-entries will appear here with equipment and conditions.
+At v0.1.0-alpha release time (29 December 2026) no hardware or
+on-air test of libjl1 itself had been performed yet. That changed
+the next day:
+
+- **30 December 2026 — first on-air decode.** Equipment: Jungle
+  RTL-SDR WebSDR at dxjungle.nl running a receive-only libjl1
+  decoder compiled to WebAssembly, built from the public library.
+  Band/mode: 434.750 MHz FM, JL1 Normal profile. Counterpart: a
+  handheld broadcasting JL1 chat. Outcome: live decode, reported
+  SNR 14.0 dB. Single-station reception; no range claim.
+
+The existing implementations' hardware history (Studio, JL1 Chat,
+Monkey Talkie firmware on real radios) remains theirs and is not
+relabelled as libjl1's. Further libjl1 hardware log entries will
+appear here with equipment and conditions.
 
 ## Regression discipline
 
