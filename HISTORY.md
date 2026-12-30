@@ -50,4 +50,18 @@ durably, publicly and verifiably recorded. That record is
 [AUTHORS.md](AUTHORS.md) and the attribution term in
 [NOTICE](NOTICE).
 
+## First on-air decode
+
+**First on-air decode — 30 December 2026.** One day after the
+v0.1.0-alpha release, a receive-only libjl1 decoder compiled to
+WebAssembly (WASM) and embedded in the Jungle RTL-SDR WebSDR at
+[dxjungle.nl](https://dxjungle.nl) decoded a live JL1 transmission
+on air: 434.750 MHz FM, Normal profile, reported SNR 14.0 dB,
+broadcast chat from a handheld. The decoder was built from the
+public libjl1 library alone — continuous PCM from the SDR in,
+decode callback out, exactly the streaming integration path this
+library is designed for. This is a single-station reception log
+entry, not a range or weak-signal measurement; simulated figures
+elsewhere in this repository remain simulations.
+
 *Keep things Monkey Proof.* 🍌

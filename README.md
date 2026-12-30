@@ -226,9 +226,13 @@ exactly what has been proven:
   in both directions at all three speeds (6 Studio-generated vectors
   decoded by libjl1; 5 libjl1-generated vectors decoded by Studio),
   plus the Monkey Talkie firmware's PCM compatibility fixtures decoded
-  by libjl1 at all three speeds. **No libjl1 hardware or on-air test
-  has been performed yet**, and no acoustic test against JL1 Chat;
-  those are planned, not claimed.
+  by libjl1 at all three speeds. **First on-air decode:
+  30 December 2026** — a receive-only libjl1 WASM decoder in the
+  Jungle RTL-SDR WebSDR at dxjungle.nl decoded a live JL1 FM
+  transmission on 434.750 MHz (Normal, 14.0 dB SNR); see
+  [HISTORY.md](HISTORY.md) and [docs/TESTING.md](docs/TESTING.md).
+  No acoustic test against JL1 Chat yet; that remains planned, not
+  claimed.
 - **Weak-signal performance** is not claimed beyond measured/simulated
   figures in [docs/PERFORMANCE.md](docs/PERFORMANCE.md). JL1 is a
   messaging mode in ~2 kHz, not a weak-signal mode in the FT8 sense.
