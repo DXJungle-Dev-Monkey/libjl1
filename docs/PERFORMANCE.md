@@ -187,10 +187,14 @@ derivation time if ENC is used.
 
 ## Hardware / on-air results
 
-**None yet for libjl1 itself (v0.1.0-alpha).** No hardware or on-air
-performance measurement of this library has been performed.
-
-Until entries exist here, the honest statement is: JL1 the protocol is
-hardware-tested through Studio, JL1 Chat and the Monkey Talkie
-firmware; libjl1's own hardware numbers will appear here when they
-have actually been measured, with their conditions.
+**First on-air reception: 30 December 2026.** A receive-only
+libjl1 WASM decoder in the Jungle RTL-SDR WebSDR (dxjungle.nl)
+decoded a live JL1 FM transmission on 434.750 MHz, Normal profile,
+at a reported 14.0 dB SNR. That is a reception log entry, not a
+performance measurement: no range, threshold or CPU figure is
+claimed from it. At v0.1.0-alpha release time (29 December 2026)
+no hardware or on-air measurement of this library existed; JL1 the
+protocol was already hardware-tested through Studio, JL1 Chat and
+the Monkey Talkie firmware. libjl1's own measured hardware numbers
+will appear here when they have actually been measured, with their
+conditions.

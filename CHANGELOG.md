@@ -13,6 +13,11 @@ Open-source digital radio messaging by [DX Jungle](https://dxjungle.nl).
 
 ### Documentation
 
+- First on-air decode recorded (30 December 2026): receive-only
+  libjl1 WASM decoder in the Jungle RTL-SDR WebSDR decoded a live
+  JL1 FM transmission on 434.750 MHz (Normal, 14.0 dB SNR). README,
+  HISTORY, TESTING and PERFORMANCE updated; the v0.1.0-alpha notes
+  below describe the state at release time and are unchanged.
 - Authorship and origin documentation: official origin statement for
   JungleLink (JL1) in README, NOTICE and API/integration docs, plus
   new `AUTHORS.md`, `HISTORY.md`, `AGENTS.md` and `llms.txt`. No code,
