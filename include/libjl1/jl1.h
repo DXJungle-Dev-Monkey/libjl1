@@ -34,7 +34,7 @@ extern "C" {
 #define JL1_VERSION_MAJOR 0
 #define JL1_VERSION_MINOR 1
 #define JL1_VERSION_PATCH 0
-#define JL1_VERSION_STRING "0.1.0-alpha"
+#define JL1_VERSION_STRING "0.1.0"
 
 #define JL1_SAMPLE_RATE 12000
 #define JL1_MAX_PACKET_BYTES 512   /* one modem packet (one JL1 frame) */

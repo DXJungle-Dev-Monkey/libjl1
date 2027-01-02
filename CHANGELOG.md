@@ -9,7 +9,18 @@ wire protocol (version 1) does not change incompatibly.
 **libjl1 — One protocol. Any radio. Any platform.**
 Open-source digital radio messaging by [DX Jungle](https://dxjungle.nl).
 
-## [Unreleased]
+## [0.1.0] — 2027-01-02
+
+First regular release: the tested v0.1.0-alpha code promoted to
+v0.1.0 with no functional or wire-protocol changes (JL1 wire
+version 1). Version string, README status and citation/archive
+metadata (CITATION.cff, .zenodo.json) updated for this release.
+The C API may still be refined before 1.0.0.
+
+### Added
+
+- Citation and archive metadata (CITATION.cff, .zenodo.json,
+  version 0.1.0) so the release can be cited with a DOI.
 
 ### Documentation
 

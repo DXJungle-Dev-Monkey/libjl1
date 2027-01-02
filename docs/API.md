@@ -72,7 +72,7 @@ hosts.
 ```c
 #include <libjl1/jl1.h>
 
-#define JL1_VERSION_STRING "0.1.0-alpha"
+#define JL1_VERSION_STRING "0.1.0"
 #define JL1_SAMPLE_RATE 12000
 #define JL1_MAX_PACKET_BYTES 512   /* one modem packet (one JL1 frame) */
 #define JL1_MAX_IDENTITY 32
@@ -307,7 +307,7 @@ be called again to reconfigure; the RX buffer and reassembly state
 are kept. `jl1_reset()` clears the RX streaming buffer, reassembly
 state, queued messages and SNR estimate, keeping configuration; it
 is safe mid-frame — a partial frame is discarded and the next frame
-decodes cleanly. `jl1_version()` returns e.g. `"0.1.0-alpha"` (static
+decodes cleanly. `jl1_version()` returns e.g. `"0.1.0"` (static
 storage; do not free). Log it at start-up and include it in bug
 reports and in your About/credits attribution.
 

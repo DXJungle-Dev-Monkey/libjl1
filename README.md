@@ -25,7 +25,8 @@ The same waveform is already spoken by JungleLink Studio on
 Monkey Talkie 950 Pro JL1 Chat Edition handheld firmware. `libjl1` packages
 that proven modem and protocol core as a reusable library.
 
-> **Status: v0.1.0-alpha.** This is a first public alpha. The wire protocol
+> **Status: v0.1.0.** First regular release, promoting the tested
+> v0.1.0-alpha code without functional or wire changes. The wire protocol
 > (JL1 wire version 1) is unchanged and compatible with the existing
 > implementations; the C API may still change before 1.0. See
 > [Status and limitations](#status-and-limitations) for an honest account of
