@@ -1,0 +1,24 @@
+# Citation metadata for libjl1; see AUTHORS.md and HISTORY.md.
+cff-version: 1.2.0
+message: "If you use or reference this work, please cite it and credit DX Jungle (dxjungle.nl)."
+title: "libjl1: JungleLink (JL1) C Modem and Protocol Library"
+type: software
+authors:
+  - family-names: "PD1TWO (Dev-Monkey)"
+    alias: "Dev-Monkey"
+    affiliation: "DX Jungle, Netherlands"
+    website: "https://dxjungle.nl"
+abstract: >-
+  The standalone C11 modem and protocol library for JungleLink (JL1). It provides encoding and continuous streaming decoding of JL1 audio frames using a platform-independent C API for desktop, SDR and embedded applications. JungleLink (JL1) was created and originally developed in 2026 by PD1TWO (Dev-Monkey), founder of DX Jungle, the Netherlands. Project website: https://dxjungle.nl. The library is GPL-3.0-or-later with the attribution term in NOTICE under GPLv3 section 7(b). See LICENSE and NOTICE for the original terms. Third-party contributions and independent implementations retain their respective authorship and licences.
+repository-code: "https://github.com/DXJungle-Dev-Monkey/libjl1"
+url: "https://dxjungle.nl"
+license: GPL-3.0-or-later
+keywords:
+  - "JungleLink"
+  - "JL1"
+  - "DX Jungle"
+  - "amateur radio"
+  - "digital radio"
+  - "radio messaging"
+  - "OFDM"
+  - "software-defined radio"
